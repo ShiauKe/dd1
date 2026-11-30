@@ -13,5 +13,5 @@
   "control_artifact": "a49175497526",
   "last_result": "poll_degraded",
   "error": "Command failed: git fetch origin main",
-  "observed_at": "2026-11-30T15:51:02.247Z"
+  "observed_at": "2026-11-30T16:07:18.916Z"
 }
