@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "desired_sha": null,
-  "validated_sha": null,
+  "desired_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
+  "validated_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
   "running_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
   "last_good_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
   "health": "healthy",
   "controller": "ready",
   "alive": true,
   "converging": true,
-  "poll_seq": 34103,
-  "last_poll_at": "2026-12-03T14:28:23.074Z",
+  "poll_seq": 34104,
+  "last_poll_at": "2026-12-03T14:35:09.893Z",
   "control_artifact": "a49175497526",
-  "last_result": "poll_degraded",
-  "error": "From https://github.com/ShiauKe/dd1\n * branch            main       -> FETCH_HEAD",
-  "observed_at": "2026-12-03T14:35:06.400Z"
+  "last_result": "poll_ok",
+  "error": null,
+  "observed_at": "2026-12-03T14:35:12.675Z"
 }
