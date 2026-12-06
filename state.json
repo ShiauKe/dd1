@@ -8,10 +8,10 @@
   "controller": "ready",
   "alive": true,
   "converging": true,
-  "poll_seq": 37282,
-  "last_poll_at": "2026-12-06T05:23:05.196Z",
+  "poll_seq": 37283,
+  "last_poll_at": "2026-12-06T05:23:10.197Z",
   "control_artifact": "a49175497526",
   "last_result": "poll_ok",
   "error": null,
-  "observed_at": "2026-12-06T05:23:07.100Z"
+  "observed_at": "2026-12-06T05:23:12.519Z"
 }
