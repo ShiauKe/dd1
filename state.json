@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "desired_sha": null,
-  "validated_sha": null,
+  "desired_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
+  "validated_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
   "running_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
   "last_good_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
   "health": "healthy",
   "controller": "ready",
   "alive": true,
   "converging": true,
-  "poll_seq": 44518,
-  "last_poll_at": "2026-12-09T16:04:50.602Z",
+  "poll_seq": 44519,
+  "last_poll_at": "2026-12-09T16:18:18.384Z",
   "control_artifact": "a49175497526",
-  "last_result": "poll_degraded",
-  "error": "Command failed: git fetch origin main",
-  "observed_at": "2026-12-09T16:18:14.891Z"
+  "last_result": "poll_ok",
+  "error": null,
+  "observed_at": "2026-12-09T16:49:55.747Z"
 }
