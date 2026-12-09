@@ -8,10 +8,10 @@
   "controller": "ready",
   "alive": true,
   "converging": true,
-  "poll_seq": 44332,
-  "last_poll_at": "2026-12-09T09:42:59.021Z",
+  "poll_seq": 44333,
+  "last_poll_at": "2026-12-09T10:00:01.946Z",
   "control_artifact": "a49175497526",
   "last_result": "poll_degraded",
-  "error": "fatal: unable to access 'https://github.com/ShiauKe/dd1.git/': Failed to connect to github.com port 443 after 1017893 ms: Timeout was reached",
-  "observed_at": "2026-12-09T09:59:58.805Z"
+  "error": "fatal: unable to access 'https://github.com/ShiauKe/dd1.git/': Failed to connect to github.com port 443 after 724946 ms: Timeout was reached",
+  "observed_at": "2026-12-09T10:12:09.126Z"
 }
