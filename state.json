@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "desired_sha": null,
-  "validated_sha": null,
+  "desired_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
+  "validated_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
   "running_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
   "last_good_sha": "a3677c05402e7ab8faf476c09c4a7c89371c1f0f",
   "health": "healthy",
   "controller": "ready",
   "alive": true,
   "converging": true,
-  "poll_seq": 45295,
-  "last_poll_at": "2026-12-11T03:04:21.267Z",
+  "poll_seq": 45296,
+  "last_poll_at": "2026-12-11T03:30:07.144Z",
   "control_artifact": "a49175497526",
-  "last_result": "poll_degraded",
-  "error": "fatal: unable to access 'https://github.com/ShiauKe/dd1.git/': Failed to connect to github.com port 443 after 988729 ms: Timeout was reached",
-  "observed_at": "2026-12-11T03:30:03.852Z"
+  "last_result": "poll_ok",
+  "error": null,
+  "observed_at": "2026-12-11T03:30:09.063Z"
 }
