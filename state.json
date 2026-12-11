@@ -8,10 +8,10 @@
   "controller": "ready",
   "alive": true,
   "converging": true,
-  "poll_seq": 45416,
-  "last_poll_at": "2026-12-11T08:00:51.224Z",
+  "poll_seq": 45417,
+  "last_poll_at": "2026-12-11T08:09:25.286Z",
   "control_artifact": "a49175497526",
   "last_result": "poll_degraded",
-  "error": "Command failed: git fetch origin main",
-  "observed_at": "2026-12-11T08:09:21.699Z"
+  "error": "fatal: unable to access 'https://github.com/ShiauKe/dd1.git/': SSL connection timeout",
+  "observed_at": "2026-12-11T08:24:38.980Z"
 }
