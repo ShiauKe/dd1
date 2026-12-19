@@ -8,10 +8,10 @@
   "controller": "ready",
   "alive": true,
   "converging": true,
-  "poll_seq": 49417,
-  "last_poll_at": "2026-12-19T05:57:17.319Z",
+  "poll_seq": 49418,
+  "last_poll_at": "2026-12-19T06:08:08.365Z",
   "control_artifact": "a49175497526",
   "last_result": "poll_degraded",
-  "error": "Command failed: git fetch origin main",
-  "observed_at": "2026-12-19T06:08:04.758Z"
+  "error": "fatal: unable to access 'https://github.com/ShiauKe/dd1.git/': Failed to connect to github.com port 443 after 981710 ms: Timeout was reached",
+  "observed_at": "2026-12-19T06:24:32.011Z"
 }
