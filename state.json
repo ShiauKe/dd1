@@ -8,10 +8,10 @@
   "controller": "ready",
   "alive": true,
   "converging": true,
-  "poll_seq": 49328,
-  "last_poll_at": "2026-12-19T02:36:43.821Z",
+  "poll_seq": 49329,
+  "last_poll_at": "2026-12-19T03:05:05.928Z",
   "control_artifact": "a49175497526",
   "last_result": "poll_degraded",
-  "error": "fatal: unable to access 'https://github.com/ShiauKe/dd1.git/': Recv failure: Connection reset by peer",
-  "observed_at": "2026-12-19T03:05:02.866Z"
+  "error": "Command failed: git fetch origin main",
+  "observed_at": "2026-12-19T03:40:33.187Z"
 }
