@@ -13,5 +13,5 @@
   "control_artifact": "a49175497526",
   "last_result": "poll_degraded",
   "error": "fatal: unable to access 'https://github.com/ShiauKe/dd1.git/': Failed to connect to github.com port 443 after 934416 ms: Timeout was reached",
-  "observed_at": "2026-12-23T03:45:59.033Z"
+  "observed_at": "2026-12-23T04:03:52.906Z"
 }
